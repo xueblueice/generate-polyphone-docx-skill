@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate Polyphone DOCX"
+  short_description: "Generate Chinese polyphone review DOCX worksheets"
+  default_prompt: "Use $generate-polyphone-docx to create a two-column Chinese polyphone review DOCX from my character list."
